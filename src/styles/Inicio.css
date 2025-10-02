@@ -1,0 +1,71 @@
+
+
+/* Contenedor principal del login */
+.login-container {
+   background: #484545;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-form{
+  margin-bottom: 1px;
+}
+
+/* Encabezado */
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 2px;
+  color: #ffffff;
+}
+
+/* Etiquetas */
+.login-container label {
+  display: block;
+  margin-bottom: 1px;
+  font-weight: bold;
+  color: #f8f5f5;
+}
+
+/* Inputs */
+.login-container input[type="email"],
+.login-container input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 1px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2c2c2c;
+  color: #ffffff;
+}
+
+.login-container input::placeholder {
+  color: #888888;
+}
+
+/* Botones */
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 1px; /* reducido para que no haya tanta separación */
+  background-color: #4a90e2;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.login-container button:hover {
+  background-color: #357ab8;
+}
+
+/* Mensaje de error o éxito */
+.login-container p {
+  text-align: center;
+  margin-top: 1px;
+  color: #ff6b6b;
+}

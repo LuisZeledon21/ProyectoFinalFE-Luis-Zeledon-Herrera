@@ -1,0 +1,34 @@
+
+
+.pago {
+    margin-top: 50px;
+  background-color: #1f1f1f;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+  width: 300px;
+  text-align: center;
+}
+
+h3 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  color: #ffffff;
+}
+
+p {
+  margin: 8px 0;
+  font-size: 1rem;
+  color: #cccccc;
+}
+
+.btn-pago{
+    height: 40px;
+    background-color: aqua;
+    color: rgb(19, 16, 16);
+    font-weight: bolder;
+}
+
+.btn-pago:hover{
+    background-color: rgb(74, 143, 233);
+}

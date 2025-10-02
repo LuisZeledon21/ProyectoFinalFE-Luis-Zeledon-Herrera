@@ -1,0 +1,72 @@
+
+  body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+.registro-container {
+  background: #484545;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+
+.registro-container h2 {
+  margin-bottom: 20px;
+  color: #f8f5f5;
+  text-align: center;
+}
+
+
+.formulario-registro label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #f8f5f5;
+}
+
+.formulario-registro input {
+  background-color: #2c2c2c;;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: border-color 0.3s;
+  color: white;
+  font-weight: bolder;
+}
+
+.formulario-registro input:focus {
+  border-color: #e9eef4;
+  outline: none;
+}
+
+
+.formulario-registro button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007BFF;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.formulario-registro button:hover {
+  background-color: #0056b3;
+}
+
+p{
+  color: white;
+}

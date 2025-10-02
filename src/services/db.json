@@ -1,0 +1,96 @@
+{
+  "usuarios": [
+    {
+      "id": "8c7a",
+      "nombreUser": "Pedro",
+      "emailUser": "pedro@gmail.com",
+      "claveUser": "1234",
+      "tipoUsuario": "admin",
+      "nombre": "Pedro",
+      "password": "1234",
+      "estado": "admin"
+    },
+    {
+      "id": "2f0c",
+      "nombreUser": "Luis",
+      "emailUser": "luis@gmail.com",
+      "claveUser": "12345",
+      "tipoUsuario": "usuario",
+      "fechaRegistro": "1/9/2025"
+    },
+    {
+      "id": "1292",
+      "nombreUser": "Juan",
+      "emailUser": "juan@juan.com",
+      "claveUser": "123",
+      "tipoUsuario": "usuario",
+      "fechaRegistro": "2/9/2025"
+    }
+  ],
+  "eventos": [
+    {
+      "id": "93f8",
+      "titulo": "CostaFest ",
+      "descripcion": "Evento de musica Nacional",
+      "fechaEvento": "2025-09-29",
+      "horaEvento": "15:25",
+      "lugarEvento": "Parque Viva",
+      "estado": "activo"
+    },
+    {
+      "id": "4509",
+      "titulo": "CostaRock",
+      "descripcion": "Ven a disfrutar de un día lleno de música nacional con las bandas más emblemáticas que hemos tenido a lo largo de la historia del Rock Nacional",
+      "fechaEvento": "2025-10-13",
+      "horaEvento": "13:00",
+      "lugarEvento": "Centro de Eventos Pedregal",
+      "estado": "activo"
+    },
+    {
+      "id": "bbb2",
+      "titulo": "Fiesta Halloween",
+      "descripcion": "Fiesta temática de Halloween",
+      "fechaEvento": "2025-10-31",
+      "horaEvento": "18:00",
+      "lugarEvento": "Santa Ana",
+      "estado": "activo"
+    },
+    {
+      "id": "0788",
+      "titulo": "Fiesta",
+      "descripcion": "Fiesta",
+      "fechaEvento": "2025-10-10",
+      "horaEvento": "20:00",
+      "lugarEvento": "Escazu",
+      "estado": "activo"
+    }
+  ],
+  "pagos": [
+    {
+      "id": "8f89",
+      "evento": {
+        "id": "bbb2",
+        "titulo": "Fiesta Halloween",
+        "descripcion": "Fiesta temática de Halloween",
+        "fechaEvento": "2025-10-31",
+        "horaEvento": "18:00",
+        "lugarEvento": "Santa Ana",
+        "estado": "activo"
+      },
+      "idUsuario": "ccc0"
+    },
+    {
+      "id": "f900",
+      "evento": {
+        "id": "4509",
+        "titulo": "CostaRock",
+        "descripcion": "Ven a disfrutar de un día lleno de música nacional con las bandas más emblemáticas que hemos tenido a lo largo de la historia del Rock Nacional",
+        "fechaEvento": "2025-10-13",
+        "horaEvento": "13:00",
+        "lugarEvento": "Centro de Eventos Pedregal",
+        "estado": "activo"
+      },
+      "idUsuario": "2f0c"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+body {
+  background-color: #121212;
+  font-family: 'Segoe UI', sans-serif;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+.modal-editar-usuario {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgba(18, 18, 18, 0.9);
+}
+
+.formulario {
+  background-color: #1e1e1e;
+  padding: 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.7);
+}
+
+.formulario h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.formulario label {
+  display: block;
+  margin-bottom: 6px;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #cccccc;
+}
+
+.formulario input {
+  width: 100%;
+  padding: 10px;
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 6px;
+  color: #fff;
+}
+
+.formulario input:focus {
+  border-color: #3f51b5;
+  outline: none;
+}
+
+.acciones {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-guardar,
+.btn-cancelar {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-guardar {
+  background-color: #3f51b5;
+  color: #fff;
+}
+
+.btn-guardar:hover {
+  background-color: #303f9f;
+}
+
+.btn-cancelar {
+  background-color: #555;
+  color: #fff;
+}
+
+.btn-cancelar:hover {
+  background-color: #777;
+}

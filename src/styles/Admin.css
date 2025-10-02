@@ -1,0 +1,44 @@
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+}
+
+/* Menú vertical */
+.menu-vertical {
+  width: 1px;
+  height: 100vh; /* Toma toda la altura de la ventana */
+  background-color: #2c3e50;
+  position: fixed; /* Fijo al lado izquierdo */
+  top: 67px;
+  left: 0;
+}
+
+.menu-vertical ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-vertical li {
+  border-bottom: 1px solid #34495e;
+}
+
+.menu-vertical a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+  transition: background 0.3s;
+}
+
+.menu-vertical a:hover {
+  background-color: #1abc9c;
+}
+
+/* Contenido principal (con margen para que no quede detrás del menú) */
+.contenido {
+  margin-left: 200px; /* Igual al ancho del menú */
+  padding: 20px;
+  flex: 1;
+}

@@ -1,0 +1,53 @@
+.contenedorPrincipal {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.contenedorPrincipal h1 {
+  font-size: 2.5rem;
+  color: #67facc;
+  font-weight: bold;
+  border-bottom: 2px solid #3498db;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.lista-eventos {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 20px 40px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.evento {
+  background-color: #2e3235;
+  border: 2px solid #3498db; /* Borde visible en azul */
+  border-left-width: 6px; /* Borde izquierdo más grueso como detalle */
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.evento:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.evento h3 {
+  margin: 0 0 10px;
+  font-size: 1.4rem;
+  color:#67facc;
+}
+
+.evento p {
+  margin: 5px 0;
+  color: #f4f2f2;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
